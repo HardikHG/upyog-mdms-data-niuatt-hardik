@@ -1,0 +1,50 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Garbage",
+  "ApplicationStatus": [
+    {
+      "code": "INITIATED",
+      "active": true
+    },
+    {
+      "code": "PENDING_FOR_VERIFICATION",
+      "active": true
+    },
+    {
+      "code": "PENDING_FOR_APPROVAL",
+      "active": true
+    },
+    {
+      "code": "EDIT_APPLICATION",
+      "active": true
+    },
+    {
+      "code": "APPROVED",
+      "active": true
+    },
+    {
+      "code": "ACTIVE",
+      "active": true
+    },
+    {
+      "code": "DISCONNECTED",
+      "active": true
+    },
+    {
+      "code": "PERMANENTLY_DISCONNECTED",
+      "active": true
+    },
+    {
+      "code": "REJECTED",
+      "active": true
+    },
+    {
+      "code": "PENDING_FOR_PAYMENT",
+      "active": true
+    },
+    {
+      "code": "PAID",
+      "active": true
+    }
+  ]
+}

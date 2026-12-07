@@ -1,0 +1,22 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Garbage",
+  "DisconnectionReason": [
+    {
+      "code": "PROPERTY_VACANT",
+      "active": true
+    },
+    {
+      "code": "TENANT_VACATED",
+      "active": true
+    },
+    {
+      "code": "MAJOR_RENOVATION",
+      "active": true
+    },
+    {
+      "code": "OTHER",
+      "active": true
+    }
+  ]
+}
