@@ -23,6 +23,26 @@
       "active": true
     },
     {
+      "name": "Pending For Disconnection Verification",
+      "code": "PENDING_FOR_DISCONNECTION_VERIFICATION",
+      "active": true
+    },
+    {
+      "name": "Pending For Disconnection Approval",
+      "code": "PENDING_FOR_DISCONNECTION_APPROVAL",
+      "active": true
+    },
+    {
+      "name": "Pending For Permanent Disconnection Verification",
+      "code": "PENDING_FOR_PERMANENT_DISCONNECTION_VERIFICATION",
+      "active": true
+    },
+    {
+      "name": "Pending For Permanent Disconnection Approval",
+      "code": "PENDING_FOR_PERMANENT_DISCONNECTION_APPROVAL",
+      "active": true
+    },
+    {
       "name": "Approved",
       "code": "APPROVED",
       "active": true
