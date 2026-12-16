@@ -3,8 +3,8 @@
   "moduleName": "Garbage",
   "TenantRequiredDocuments": [
     {
-      "code": "APPLICANT.IDENTITYPROOF",
-      "documentType": "APPLICANT.IDENTITYPROOF",
+      "code": "TENANT.IDENTITYPROOF",
+      "documentType": "TENANT.IDENTITYPROOF",
       "required": true,
       "active": true,
       "hasDropdown": true,
@@ -22,27 +22,27 @@
       },
       "dropdownData": [
         {
-          "code": "APPLICANT.IDENTITYPROOF.AADHAAR",
+          "code": "TENANT.IDENTITYPROOF.AADHAAR",
           "active": true
         },
         {
-          "code": "APPLICANT.IDENTITYPROOF.PAN",
+          "code": "TENANT.IDENTITYPROOF.PAN",
           "active": true
         },
         {
-          "code": "APPLICANT.IDENTITYPROOF.PASSPORT",
+          "code": "TENANT.IDENTITYPROOF.PASSPORT",
           "active": true
         },
         {
-          "code": "APPLICANT.IDENTITYPROOF.VOTERID",
+          "code": "TENANT.IDENTITYPROOF.VOTERID",
           "active": true
         }
       ],
-      "description": "APPLICANT.IDENTITYPROOF_DESCRIPTION"
+      "description": "TENANT.IDENTITYPROOF_DESCRIPTION"
     },
     {
-      "code": "APPLICANT.RENTPROOF",
-      "documentType": "APPLICANT.RENTPROOF",
+      "code": "TENANT.RENTPROOF",
+      "documentType": "TENANT.RENTPROOF",
       "required": true,
       "active": true,
       "hasDropdown": true,
@@ -60,15 +60,15 @@
       },
       "dropdownData": [
         {
-          "code": "APPLICANT.RENTPROOF.RENTAGREEMENT",
+          "code": "TENANT.RENTPROOF.RENTAGREEMENT",
           "active": true
         },
         {
-          "code": "APPLICANT.RENTPROOF.LEASEDEED",
+          "code": "TENANT.RENTPROOF.LEASEDEED",
           "active": true
         }
       ],
-      "description": "APPLICANT.RENTPROOF_DESCRIPTION"
+      "description": "TENANT.RENTPROOF_DESCRIPTION"
     }
   ]
 }

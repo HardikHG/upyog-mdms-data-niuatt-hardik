@@ -1,0 +1,21 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Garbage",
+  "PaymentStatus": [
+    {
+      "name": "Pending For Payment",
+      "code": "PENDING_FOR_PAYMENT",
+      "active": true
+    },
+    {
+      "name": "Pending",
+      "code": "PENDING",
+      "active": true
+    },
+    {
+      "name": "Paid",
+      "code": "PAID",
+      "active": true
+    }
+  ]
+}

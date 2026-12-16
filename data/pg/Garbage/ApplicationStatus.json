@@ -3,11 +3,6 @@
   "moduleName": "Garbage",
   "ApplicationStatus": [
     {
-      "name": "Initiated",
-      "code": "INITIATED",
-      "active": true
-    },
-    {
       "name": "Pending For Verification",
       "code": "PENDING_FOR_VERIFICATION",
       "active": true
@@ -20,6 +15,11 @@
     {
       "name": "Edit Application",
       "code": "EDIT_APPLICATION",
+      "active": true
+    },
+    {
+      "name": "Pending For Citizen Action",
+      "code": "PENDING_FOR_CITIZEN_ACTION",
       "active": true
     },
     {
@@ -48,6 +48,11 @@
       "active": true
     },
     {
+      "name": "Reconnected",
+      "code": "RECONNECTED",
+      "active": true
+    },
+    {
       "name": "Disconnected",
       "code": "DISCONNECTED",
       "active": true
@@ -60,16 +65,6 @@
     {
       "name": "Rejected",
       "code": "REJECTED",
-      "active": true
-    },
-    {
-      "name": "Pending For Payment",
-      "code": "PENDING_FOR_PAYMENT",
-      "active": true
-    },
-    {
-      "name": "Paid",
-      "code": "PAID",
       "active": true
     }
   ]
