@@ -39902,6 +39902,12 @@
       "actionid": 4841,
       "actioncode": "",
       "tenantId": "pg"
+    },
+	{
+      "rolecode": "ADS_CEMP",
+      "actionid": 698,
+      "actioncode": "",
+      "tenantId": "pg"
     }
   ]
 }
