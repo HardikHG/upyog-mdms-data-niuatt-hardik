@@ -29775,6 +29775,12 @@
       "tenantId": "pg"
     },
     {
+      "rolecode": "CITIZEN",
+      "actionid": 4842,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
       "rolecode": "EW_VENDOR",
       "actionid": 2849,
       "actioncode": "",
@@ -29789,6 +29795,12 @@
     {
       "rolecode": "EW_VENDOR",
       "actionid": 2851,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "EW_VENDOR",
+      "actionid": 4842,
       "actioncode": "",
       "tenantId": "pg"
     },

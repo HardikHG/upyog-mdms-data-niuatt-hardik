@@ -18711,6 +18711,17 @@
       "path": ""
     },
     {
+      "id": 4842,
+      "name": "Detail Search Ewaste application",
+      "url": "/ewaste-services/ewaste-request/_detailsearch",
+      "displayName": "Detail Search Ewaste Application",
+      "orderNumber": 4,
+      "enabled": false,
+      "serviceCode": "ewaste-services",
+      "code": "null",
+      "path": ""
+    },
+    {
       "id": 2852,
       "name": "VS_SEARCH_VERIFY",
       "url": "digit-ui-card",
