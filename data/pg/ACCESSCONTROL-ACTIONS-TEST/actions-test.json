@@ -31782,6 +31782,28 @@
       "serviceCode": "sv-services",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 4842,
+      "name": "Search Draft Application",
+      "url": "/upyog-draft-service/draft/v1/_search",
+      "displayName": "Search Draft Application",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-draft-service",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4843,
+      "name": "Save Draft Application",
+      "url": "/upyog-draft-service/draft/v1/_save",
+      "displayName": "Save Draft Application",
+      "orderNumber": 2,
+      "enabled": false,
+      "serviceCode": "upyog-draft-service",
+      "code": "null",
+      "path": ""
     }
   ]
 }

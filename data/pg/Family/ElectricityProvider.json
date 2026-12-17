@@ -1,0 +1,36 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Family",
+  "ElectricityProvider": [
+    {
+      "name": "DHBVNL",
+      "code": "DHBVNL",
+      "i18nKey": "DHBVNL",
+      "active": true
+    },
+    {
+      "name": "UHBVNL",
+      "code": "UHBVNL",
+      "i18nKey": "UHBVNL",
+      "active": true
+    },
+    {
+      "name": "HPGCL",
+      "code": "HPGCL",
+      "i18nKey": "HPGCL",
+      "active": true
+    },
+    {
+      "name": "Tata Power DDL",
+      "code": "TATA_POWER_DDL",
+      "i18nKey": "TATA_POWER_DDL",
+      "active": true
+    },
+    {
+      "name": "BRPL",
+      "code": "BRPL",
+      "i18nKey": "BRPL",
+      "active": true
+    }
+  ]
+}
