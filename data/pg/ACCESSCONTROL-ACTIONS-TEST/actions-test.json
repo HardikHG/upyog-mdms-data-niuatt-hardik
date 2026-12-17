@@ -18711,6 +18711,17 @@
       "path": ""
     },
     {
+      "id": 4850,
+      "name": "Detail Search Ewaste application",
+      "url": "/ewaste-services/ewaste-request/_detailsearch",
+      "displayName": "Detail Search Ewaste Application",
+      "orderNumber": 4,
+      "enabled": false,
+      "serviceCode": "ewaste-services",
+      "code": "null",
+      "path": ""
+    },
+    {
       "id": 2852,
       "name": "VS_SEARCH_VERIFY",
       "url": "digit-ui-card",
@@ -31769,6 +31780,28 @@
       "orderNumber": 1,
       "enabled": false,
       "serviceCode": "sv-services",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4842,
+      "name": "Search Draft Application",
+      "url": "/upyog-draft-service/draft/v1/_search",
+      "displayName": "Search Draft Application",
+      "orderNumber": 1,
+      "enabled": false,
+      "serviceCode": "upyog-draft-service",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4843,
+      "name": "Save Draft Application",
+      "url": "/upyog-draft-service/draft/v1/_save",
+      "displayName": "Save Draft Application",
+      "orderNumber": 2,
+      "enabled": false,
+      "serviceCode": "upyog-draft-service",
       "code": "null",
       "path": ""
     }
