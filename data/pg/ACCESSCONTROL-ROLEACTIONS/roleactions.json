@@ -38500,6 +38500,18 @@
     },
     {
       "rolecode": "GC_CEMP",
+      "actionid": 4424,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "GC_CEMP",
+      "actionid": 4425,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "GC_CEMP",
       "actionid": 4426,
       "actioncode": "",
       "tenantId": "pg"
@@ -39927,6 +39939,48 @@
       "actioncode": "",
       "tenantId": "pg"
     },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4844,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "GC_CEMP",
+      "actionid": 4844,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "GC_VERIFIER",
+      "actionid": 4844,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "GC_APPROVER",
+      "actionid": 4844,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "GC_CEMP",
+      "actionid": 4845,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "GC_VERIFIER",
+      "actionid": 4845,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "GC_APPROVER",
+      "actionid": 4845,
+      "actioncode": "",
+      "tenantId": "pg"
+    }
 	{
       "rolecode": "SVCEMP",
       "actionid": 4750,

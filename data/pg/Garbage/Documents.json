@@ -3,8 +3,8 @@
   "moduleName": "Garbage",
   "Documents": [
     {
-      "code": "APPLICANT.IDENTITYPROOF",
-      "documentType": "APPLICANT.IDENTITYPROOF",
+      "code": "OWNER.IDENTITYPROOF",
+      "documentType": "OWNER.IDENTITYPROOF",
       "required": true,
       "active": true,
       "hasDropdown": true,
@@ -22,27 +22,27 @@
       },
       "dropdownData": [
         {
-          "code": "APPLICANT.IDENTITYPROOF.AADHAAR",
+          "code": "OWNER.IDENTITYPROOF.AADHAAR",
           "active": true
         },
         {
-          "code": "APPLICANT.IDENTITYPROOF.PAN",
+          "code": "OWNER.IDENTITYPROOF.PAN",
           "active": true
         },
         {
-          "code": "APPLICANT.IDENTITYPROOF.PASSPORT",
+          "code": "OWNER.IDENTITYPROOF.PASSPORT",
           "active": true
         },
         {
-          "code": "APPLICANT.IDENTITYPROOF.VOTERID",
+          "code": "OWNER.IDENTITYPROOF.VOTERID",
           "active": true
         }
       ],
-      "description": "APPLICANT.IDENTITYPROOF_DESCRIPTION"
+      "description": "OWNER.IDENTITYPROOF_DESCRIPTION"
     },
     {
-      "code": "APPLICANT.ADDRESSPROOF",
-      "documentType": "APPLICANT.ADDRESSPROOF",
+      "code": "OWNER.ADDRESSPROOF",
+      "documentType": "OWNER.ADDRESSPROOF",
       "required": true,
       "active": true,
       "hasDropdown": true,
@@ -60,23 +60,23 @@
       },
       "dropdownData": [
         {
-          "code": "APPLICANT.ADDRESSPROOF.ELECTRICITYBILL",
+          "code": "OWNER.ADDRESSPROOF.ELECTRICITYBILL",
           "active": true
         },
         {
-          "code": "APPLICANT.ADDRESSPROOF.RENTAGREEMENT",
+          "code": "OWNER.ADDRESSPROOF.RENTAGREEMENT",
           "active": true
         },
         {
-          "code": "APPLICANT.ADDRESSPROOF.WATERBILL",
+          "code": "OWNER.ADDRESSPROOF.WATERBILL",
           "active": true
         }
       ],
-      "description": "APPLICANT.ADDRESSPROOF_DESCRIPTION"
+      "description": "OWNER.ADDRESSPROOF_DESCRIPTION"
     },
     {
-      "code": "APPLICANT.DEATHCERTIFICATE",
-      "documentType": "APPLICANT.DEATHCERTIFICATE",
+      "code": "OWNER.DEATHCERTIFICATE",
+      "documentType": "OWNER.DEATHCERTIFICATE",
       "required": true,
       "active": true,
       "hasDropdown": true,
@@ -94,15 +94,15 @@
       },
       "dropdownData": [
         {
-          "code": "APPLICANT.DEATHCERTIFICATE.MUNICIPAL",
+          "code": "OWNER.DEATHCERTIFICATE.MUNICIPAL",
           "active": true
         }
       ],
-      "description": "APPLICANT.DEATHCERTIFICATE_DESCRIPTION"
+      "description": "OWNER.DEATHCERTIFICATE_DESCRIPTION"
     },
     {
-      "code": "APPLICANT.SPECIALCATEGORYPROOF",
-      "documentType": "APPLICANT.SPECIALCATEGORYPROOF",
+      "code": "OWNER.SPECIALCATEGORYPROOF",
+      "documentType": "OWNER.SPECIALCATEGORYPROOF",
       "required": true,
       "active": true,
       "hasDropdown": true,
@@ -120,15 +120,15 @@
       },
       "dropdownData": [
         {
-          "code": "APPLICANT.SPECIALCATEGORYPROOF.CERTIFICATE",
+          "code": "OWNER.SPECIALCATEGORYPROOF.CERTIFICATE",
           "active": true
         },
         {
-          "code": "APPLICANT.SPECIALCATEGORYPROOF.BPL_CARD",
+          "code": "OWNER.SPECIALCATEGORYPROOF.BPL_CARD",
           "active": true
         }
       ],
-      "description": "APPLICANT.SPECIALCATEGORYPROOF_DESCRIPTION"
+      "description": "OWNER.SPECIALCATEGORYPROOF_DESCRIPTION"
     }
   ]
 }

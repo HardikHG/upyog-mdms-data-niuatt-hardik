@@ -1,0 +1,26 @@
+{
+  "tenantId": "pg",
+  "moduleName": "Garbage",
+  "ConnectionStatus": [
+    {
+      "name": "Active",
+      "code": "ACTIVE",
+      "active": true
+    },
+    {
+      "name": "Inactive",
+      "code": "INACTIVE",
+      "active": true
+    },
+    {
+      "name": "Disconnected",
+      "code": "DISCONNECTED",
+      "active": true
+    },
+    {
+      "name": "Permanently Disconnected",
+      "code": "PERMANENTLY_DISCONNECTED",
+      "active": true
+    }
+  ]
+}
