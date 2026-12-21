@@ -39992,6 +39992,30 @@
         "actionid": 4750,
         "actioncode": "",
         "tenantId": "pg"
+    },
+    {
+        "rolecode": "CITIZEN",
+        "actionid": 4846,
+        "actioncode": "",
+        "tenantId": "pg"
+    },
+    {
+        "rolecode": "GC_VERIFIER",
+        "actionid": 4846,
+        "actioncode": "",
+        "tenantId": "pg"
+    },
+    {
+        "rolecode": "GC_APPROVER",
+        "actionid": 4846,
+        "actioncode": "",
+        "tenantId": "pg"
+    },
+    {
+        "rolecode": "GC_CEMP",
+        "actionid": 4846,
+        "actioncode": "",
+        "tenantId": "pg"
     }
   ]
 }
