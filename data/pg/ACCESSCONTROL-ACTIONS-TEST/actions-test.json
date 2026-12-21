@@ -31830,6 +31830,19 @@
       "serviceCode": "garbage-service",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 4846,
+      "name": "Estimate Garbage Fee",
+      "url": "/gc-services/garbage/v1/_estimate",
+      "displayName": "Estimate Garbage Fee",
+      "orderNumber": 1,
+      "queryParams": null,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "garbage-service",
+      "code": "null",
+      "path": ""
     }
   ]
 }

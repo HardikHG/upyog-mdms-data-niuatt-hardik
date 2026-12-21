@@ -8,6 +8,11 @@
       "active": true
     },
     {
+      "name": "In Workflow",
+      "code": "IN_WORKFLOW",
+      "active": true
+    },
+    {
       "name": "Inactive",
       "code": "INACTIVE",
       "active": true
