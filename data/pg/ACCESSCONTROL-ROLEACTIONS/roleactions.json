@@ -39981,6 +39981,42 @@
       "actioncode": "",
       "tenantId": "pg"
     },
+	{
+      "rolecode": "CITIZEN",
+      "actionid": 4847,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "WT_CEMP",
+      "actionid": 4847,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 4848,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+    {
+      "rolecode": "MT_CEMP",
+      "actionid": 4848,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
+	{
+      "rolecode": "WT_VENDOR",
+      "actionid": 4847,
+      "actioncode": "",
+	  "tenantId": "pg"
+    },
+	{
+	  "rolecode": "MT_VENDOR",
+      "actionid": 4848,
+      "actioncode": "",
+      "tenantId": "pg"
+    },
     {
         "rolecode": "SVCEMP",
         "actionid": 4750,
